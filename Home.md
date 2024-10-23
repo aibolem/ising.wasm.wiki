@@ -5,6 +5,10 @@ https://aibolem.github.io/ising.wasm/www/index.html
 
 ![image](https://github.com/user-attachments/assets/d227d6ec-2899-4816-ab72-a75b5e928732)
 
+... კალოჩე ...
+
+ტჸერასის შექმნის ახლებური ვიდეა, ქე რომელიცხა ხელს შევუწყობს ტჸერასის ნავოჭებში სითბოს დაგროვებას ... ეისი ტჸერასაი ძე = d3e ტეbნოლოგიურია და 3 ღერძზე იგება, რავალც აქეთ იქეთ, ისთევლე ზეითვ ...
+
 https://www.arte.tv/fr/videos/111032-002-A/plages-d-europe/
 
 ab 09.17 
