@@ -1,8 +1,14 @@
 https://github.com/aibolem/ising.wasm/wiki/
 
+my willage in the NORd.
+
+Vår familje byn i NORR (H²oЯRლი) $vÄlbÅRd, de väl вORD to say at well Board ...
+
+
+
 Was isst dass 🏛 monumentalisches SVÄLBÅRD 'd'wellboard?
 
-ЛЕНИН 
+ЛЕНИН hиhел = ხიხილი / ხეხილი (iLenin)
 
 ниужели собирались превратить в 🎃 Хехил [НИНЕЛ НЕНИЛ] сады? 
 
